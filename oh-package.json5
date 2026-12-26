@@ -1,0 +1,8 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "appdimens-harmonyos",
+  "version": "3.3.0",
+  "description": "Workspace of the AppDimens library for HarmonyOS and its example app.",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

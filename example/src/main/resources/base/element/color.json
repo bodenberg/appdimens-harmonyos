@@ -1,0 +1,12 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#F3F5FA" },
+    { "name": "page", "value": "#F3F5FA" },
+    { "name": "card", "value": "#FFFFFF" },
+    { "name": "text", "value": "#111827" },
+    { "name": "text_secondary", "value": "#4B5563" },
+    { "name": "accent", "value": "#1D4ED8" },
+    { "name": "accent_soft", "value": "#DBE4FF" },
+    { "name": "error", "value": "#B42318" }
+  ]
+}
