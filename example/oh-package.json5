@@ -1,0 +1,11 @@
+{
+  "name": "example",
+  "version": "3.3.0",
+  "description": "Example app of AppDimens for HarmonyOS.",
+  "main": "",
+  "author": "Jean Bodenberg",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "appdimens": "file:../library"
+  }
+}

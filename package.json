@@ -1,0 +1,16 @@
+{
+  "name": "appdimens-harmonyos-tools",
+  "private": true,
+  "description": "Checks that run without the HarmonyOS tools: ArkTS rules, types, tests and conformance.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "generate": "node tools/generate-names.mjs",
+    "check": "node tools/generate-names.mjs --check && node tools/arkts-check.mjs && node tools/docs-check.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@arkts/declarations": "0.0.21",
+    "ohos-typescript": "4.9.5-r11"
+  }
+}

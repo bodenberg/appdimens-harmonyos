@@ -1,0 +1,12 @@
+{
+  "name": "appdimens",
+  "version": "3.3.0",
+  "description": "Responsive dimensions for ArkTS and ArkUI.",
+  "main": "Index.ets",
+  "author": "Jean Bodenberg",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/bodenberg/appdimens-harmonyos",
+  "repository": "https://github.com/bodenberg/appdimens-harmonyos",
+  "keywords": ["responsive", "dimensions", "adaptive", "ArkUI", "appdimens"],
+  "dependencies": {}
+}
