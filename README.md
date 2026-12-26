@@ -42,6 +42,9 @@ The package is not on ohpm yet. Until then, clone this repository next to your p
 }
 ```
 
+> **Status:** the numbers, types and ArkTS rules are checked in CI, but the library was not yet built with Huawei's tools nor
+> run on a device. See [Testing](docs/TESTING.md).
+
 Then run `ohpm install`. It needs API 12 (HarmonyOS 5.0.0) or later and has no dependencies.
 
 ## Set up
@@ -170,7 +173,6 @@ Same token names and the same math on every platform — [hub](https://github.co
 | Kotlin / Compose Multiplatform | [appdimens-kmp](https://github.com/bodenberg/appdimens-kmp) | `16.sdp` |
 | iOS · macOS — SwiftUI, UIKit, AppKit, Metal | [appdimens-ios](https://github.com/bodenberg/appdimens-ios) | `16.sdp` |
 | Flutter | [appdimens-flutter](https://github.com/bodenberg/appdimens-flutter) | `16.sdp` |
-| HarmonyOS — ArkTS, ArkUI | **appdimens-harmonyos** (this repository) | `sdp(16)` |
 | React Native / Expo | [appdimens-react-native](https://github.com/bodenberg/appdimens-react-native) | `sdp(16)` |
 | Web — HTML/CSS, React, Vue, Svelte, Angular | [appdimens-web](https://github.com/bodenberg/appdimens-web) | `sdp(16)` · `16sdp` |
 | .NET — MAUI, WPF, WinForms, WinUI, Android | [appdimens-net-binding](https://github.com/bodenberg/appdimens-net-binding) | `16.Sdp()` · `{sdp:16}` |
@@ -180,6 +182,8 @@ Same token names and the same math on every platform — [hub](https://github.co
 | Roku — BrightScript / SceneGraph | [appdimens-roku](https://github.com/bodenberg/appdimens-roku) | `sdp(16)` · `ad.sdp(16)` |
 | Python — Tkinter, Qt, Kivy, pygame, Blender | [appdimens-py](https://github.com/bodenberg/appdimens-py) | `ad.sdp(16)` |
 | PHP — Laravel, Symfony, WordPress | [appdimens-php](https://github.com/bodenberg/appdimens-php) | `$d->sdp(16)` · `16sdp` |
+| Rust — egui, iced, Slint, Bevy, embedded | [appdimens-rust](https://github.com/bodenberg/appdimens-rust) | `d.sdp(16.0)` |
+| HarmonyOS — ArkTS, ArkUI | **appdimens-harmonyos** (this repository) | `sdp(16)` |
 | Games — Unity, Unreal, Godot, C/C++, .NET, Android | [appdimens-games](https://github.com/bodenberg/appdimens-games) | `64f.ASdp()` · `AppDimens.asdp(64)` · `appdimens::asdp(64)` |
 
 <!-- appdimens-family:end -->
