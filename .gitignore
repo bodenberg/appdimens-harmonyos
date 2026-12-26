@@ -1,0 +1,16 @@
+node_modules/
+oh_modules/
+.hvigor/
+.idea/
+.test/
+.cxx/
+build/
+local.properties
+*.har
+*.hap
+*.hsp
+*.p12
+*.p7b
+*.cer
+.preview/
+__pycache__/
