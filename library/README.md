@@ -12,6 +12,12 @@ Column() {
 .padding(sdp(16))
 ```
 
+Install it from ohpm. It is not there yet: until then, follow the guide linked below.
+
+```bash
+ohpm install appdimens
+```
+
 Attach the main window once, in `onWindowStageCreate` of your `UIAbility`:
 
 ```ts
