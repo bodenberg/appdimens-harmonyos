@@ -16,6 +16,7 @@ import {
 // their types is taken for granted.
 
 const FORMAT_VERSION: number = 1;
+const MAX_JSON_LEVELS: number = 64;
 const AXES: ReadonlyArray<ScalingAxis> = [
   ScalingAxis.SMALLEST_WIDTH, ScalingAxis.WIDTH, ScalingAxis.HEIGHT, ScalingAxis.MIN, ScalingAxis.MAX,
   ScalingAxis.DIAGONAL, ScalingAxis.PERIMETER
@@ -411,9 +412,35 @@ class DocumentBuilder {
   }
 }
 
+/** Refuses JSON nested without end, which can come from a remote file, before the parser reads it. */
+function checkLevels(text: string): void {
+  let levels = 0;
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const char = text.charAt(i);
+    if (quoted) {
+      if (char === '\\') {
+        i++;
+      } else if (char === '"') {
+        quoted = false;
+      }
+    } else if (char === '"') {
+      quoted = true;
+    } else if (char === '[' || char === '{') {
+      levels++;
+      if (levels > MAX_JSON_LEVELS) {
+        throw new SyntaxError(`the text is not valid JSON: nested more than ${MAX_JSON_LEVELS} levels`);
+      }
+    } else if (char === ']' || char === '}') {
+      levels--;
+    }
+  }
+}
+
 /** Reads a whole document. Nothing is kept from a document with an error. */
 export function readDocument(text: string, lookup: ParentLookup): StrategiesDocument {
   let root: Object | null;
+  checkLevels(text);
   try {
     root = JSON.parse(text) as Object | null;
   } catch (error) {
