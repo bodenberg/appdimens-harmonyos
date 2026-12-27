@@ -1,6 +1,6 @@
 # Changelog
 
-## 3.3.0 (not published yet)
+## 3.3.0 — not published yet
 
 First version for HarmonyOS.
 

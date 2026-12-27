@@ -12,7 +12,6 @@ The package is not published. Publishing is a decision of the owner and needs an
 2. Check that the name `appdimens` is free. A name with a scope, such as `@group/appdimens`, needs an organization there.
    Changing the name means changing `library/oh-package.json5`, the example and the imports in the docs.
 3. Set the version in `library/oh-package.json5` and write it in `library/CHANGELOG.md`.
-   Remove "It is not there yet" from `library/README.md`.
 4. Build: `hvigorw assembleHar --mode module -p module=library@default -p product=default -p buildMode=release`.
 5. Run the example app from that file on a device and go through the list in [Testing](TESTING.md#not-tested-yet).
 6. Publish:

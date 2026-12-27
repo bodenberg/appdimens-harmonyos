@@ -33,19 +33,14 @@ to pass around and nothing to observe.
 
 ## Install
 
-The package is not on ohpm yet. Until then, clone this repository next to your project and add the folder to the
-`oh-package.json5` of your module:
-
-```json5
-"dependencies": {
-  "appdimens": "file:../../appdimens-harmonyos/library"
-}
+```bash
+ohpm install appdimens
 ```
 
 > **Status:** the numbers, types and ArkTS rules are checked in CI, and the library and the example app are built there
 > with the HarmonyOS tools. Neither was run on a device yet. See [Testing](docs/TESTING.md).
 
-Then run `ohpm install`. It needs API 12 (HarmonyOS 5.0.0) or later and has no dependencies.
+It needs API 12 (HarmonyOS 5.0.0) or later and has no dependencies.
 
 ## Set up
 
@@ -195,7 +190,7 @@ Same token names and the same math on every platform — [hub](https://github.co
 `ssp(16)` e o valor acompanha celulares, dobráveis, tablets, computadores, relógios e TVs. Quando o aparelho gira ou a
 tela é dividida, o ArkUI refaz sozinho os componentes que usam um tamanho.
 
-1. Coloque a pasta `library` nas dependências do seu módulo e rode `ohpm install`. O pacote ainda não está no ohpm.
+1. Rode `ohpm install appdimens` no seu módulo.
 2. No `UIAbility`, chame `attachWindow(stage.getMainWindowSync())`, como no exemplo acima.
 3. Use `sdp` para espaços e `ssp` para textos. Para aplicativos que também rodam em tablets, prefira `asdp` e `assp`.
 

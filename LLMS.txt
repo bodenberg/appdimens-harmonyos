@@ -1,6 +1,6 @@
 # appdimens (HarmonyOS)
 
-> AppDimens for HarmonyOS 5.0.0 (API 12) or later: ArkTS functions that return sizes adapted to the window. `sdp(16)` in vp for layout, `ssp(16)` in fp for `fontSize`. Package `appdimens`, version 3.3.0, not on ohpm yet.
+> AppDimens for HarmonyOS 5.0.0 (API 12) or later: ArkTS functions that return sizes adapted to the window. `sdp(16)` in vp for layout, `ssp(16)` in fp for `fontSize`. Package `appdimens`, version 3.3.0: `ohpm install appdimens`.
 
 - [README](README.md): install, set up in the UIAbility, names, strategies
 - [API](docs/API.md): every function, how the window is read, scopes

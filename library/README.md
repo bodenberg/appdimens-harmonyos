@@ -12,7 +12,7 @@ Column() {
 .padding(sdp(16))
 ```
 
-Install it from ohpm. It is not there yet: until then, follow the guide linked below.
+Install it from ohpm:
 
 ```bash
 ohpm install appdimens
