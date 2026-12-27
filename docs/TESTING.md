@@ -2,7 +2,7 @@
 
 | What | How | Where it runs |
 |---|---|---|
-| The numbers of all strategies, custom ones, units and resize | 15,347 cases of the conformance kit | Node, on the ArkTS sources |
+| The numbers of all strategies, custom ones, units and resize | 15,360 cases of the conformance kit | Node, on the ArkTS sources |
 | Window, font size, detach, rules, errors, text that fits | [`tests/`](../tests) | Node, with substitutes for the system |
 | Types and ArkTS rules, against the declarations of the HarmonyOS API | [`tools/arkts-check.mjs`](../tools/arkts-check.mjs) | Node, with the TypeScript fork of the ArkTS compiler |
 | The library and the example app compile, and the app also compiles from the packed `.har` | `hvigorw`, the build tool of HarmonyOS | [CI](../.github/workflows/ci.yml), on SDK 26, for HarmonyOS 5.0.0 (12) |
