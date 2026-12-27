@@ -47,6 +47,16 @@ function uiContextOf(target: window.Window): UIContext | undefined {
   }
 }
 
+/** If the window shares the screen. Devices without split screen and floating windows do not have the function to ask. */
+function sharesScreen(target: window.Window): boolean {
+  try {
+    const status = target.getWindowStatus();
+    return status === window.WindowStatusType.SPLIT_SCREEN || status === window.WindowStatusType.FLOATING;
+  } catch (error) {
+    return false;
+  }
+}
+
 /** Reads the current size and settings of `target`. Undefined while the window has no size. */
 export function readScreen(target: window.Window): ScreenInfo | undefined {
   const properties = target.getWindowProperties();
@@ -58,7 +68,6 @@ export function readScreen(target: window.Window): ScreenInfo | undefined {
     return undefined;
   }
   const smallestWidth = Math.min(panel.width, panel.height) / density;
-  const status = target.getWindowStatus();
   return new ScreenInfo({
     width: size.width / density,
     height: size.height / density,
@@ -66,7 +75,7 @@ export function readScreen(target: window.Window): ScreenInfo | undefined {
     density: density,
     // What this window really applies to `fp`, which is 1 when the app does not follow the system font size.
     fontScale: context !== undefined ? context.fp2px(1) / density : 1,
-    multiWindow: status === window.WindowStatusType.SPLIT_SCREEN || status === window.WindowStatusType.FLOATING,
+    multiWindow: sharesScreen(target),
     device: deviceClass(smallestWidth)
   });
 }

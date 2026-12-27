@@ -326,6 +326,13 @@ describe('window binding', () => {
     assert.equal(lib.currentScreen().width, 360);
   });
 
+  test('a device without split screen still gives its size', () => {
+    target.getWindowStatus = () => { throw new Error('801'); };
+    lib.attachWindow(target);
+    assert.equal(lib.currentScreen().height, 800);
+    assert.equal(lib.currentScreen().multiWindow, false);
+  });
+
   test('a window that is closing does not break the app', () => {
     const on = target.on;
     target.on = (type, callback) => { if (type === 'windowStatusChange') throw new Error('801'); on(type, callback); };
