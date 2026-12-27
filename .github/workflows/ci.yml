@@ -52,3 +52,13 @@ jobs:
         run: hvigorw assembleHar --mode module -p module=library@default -p product=default -p buildMode=release --no-daemon --stacktrace
       - name: Example app
         run: hvigorw assembleHap --mode module -p module=example@default -p product=default -p buildMode=debug --no-daemon --stacktrace
+      # What a user of the package gets: only the files inside the .har.
+      - name: Example app, from the packed library
+        run: |
+          mkdir packed && cp library/build/default/outputs/default/*.har packed/appdimens.har
+          tar -tzf packed/appdimens.har
+          sed -i 's#file:../library#file:../packed/appdimens.har#' example/oh-package.json5
+          grep -q 'packed/appdimens.har' example/oh-package.json5
+          rm -rf example/oh_modules example/build example/oh-package-lock.json5
+          ohpm install --all
+          hvigorw assembleHap --mode module -p module=example@default -p product=default -p buildMode=release --no-daemon --stacktrace

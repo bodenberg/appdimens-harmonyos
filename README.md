@@ -42,8 +42,8 @@ The package is not on ohpm yet. Until then, clone this repository next to your p
 }
 ```
 
-> **Status:** the numbers, types and ArkTS rules are checked in CI, but the library was not yet built with Huawei's tools nor
-> run on a device. See [Testing](docs/TESTING.md).
+> **Status:** the numbers, types and ArkTS rules are checked in CI, and the library and the example app are built there
+> with the HarmonyOS tools. Neither was run on a device yet. See [Testing](docs/TESTING.md).
 
 Then run `ohpm install`. It needs API 12 (HarmonyOS 5.0.0) or later and has no dependencies.
 

@@ -130,6 +130,10 @@ export struct WindowView {
   private turn(): void {
     const context = this.getUIContext().getHostContext() as common.UIAbilityContext;
     const orientation = currentScreen().landscape ? window.Orientation.PORTRAIT : window.Orientation.LANDSCAPE;
-    context.windowStage.getMainWindowSync().setPreferredOrientation(orientation);
+    try {
+      context.windowStage.getMainWindowSync().setPreferredOrientation(orientation, () => {});
+    } catch (error) {
+      // Computers do not turn the window.
+    }
   }
 }
