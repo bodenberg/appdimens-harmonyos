@@ -68,7 +68,7 @@ class Reader {
     if (value !== undefined && typeof value !== 'boolean') {
       throw new TypeError(`${this.at(key)} must be true or false`);
     }
-    return value;
+    return value as boolean | undefined;
   }
 
   text(key: string): string | undefined {
@@ -76,7 +76,7 @@ class Reader {
     if (value !== undefined && typeof value !== 'string') {
       throw new TypeError(`${this.at(key)} must be text`);
     }
-    return value;
+    return value as string | undefined;
   }
 
   object(key: string): Reader | undefined {

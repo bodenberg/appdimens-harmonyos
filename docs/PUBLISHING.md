@@ -33,7 +33,7 @@ approved can never be used again.
 ## The key
 
 Publish the first version from your own computer: the private key and its password never leave it, and no secret is needed on
-GitHub. This repository has no workflow that publishes, because CI does not build the `.har` yet. If one is added, the private
+GitHub. This repository has no workflow that publishes. If one is added, the private
 key, its password and the publish id go only into the
 [secrets of this repository](https://github.com/bodenberg/appdimens-harmonyos/settings/secrets/actions), never into a file.
 
