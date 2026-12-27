@@ -77,6 +77,9 @@ A document with an error changes nothing. The error says where it is, for exampl
 as JSON, except those made with code. The [example app](../example/src/main/resources/rawfile/strategies.json) has a file
 with four strategies.
 
+JSON nested more than 64 levels is refused with a `SyntaxError` before it is read. When the file comes from the network,
+catch the errors of `loadStrategies`: the strategies that were there stay.
+
 ## Formulas
 
 Operators: `+ - * / % ^`, comparisons, `&& || !` and `condition ? a : b`. Functions: `min` `max` `clamp` `pow` `sqrt` `ln`

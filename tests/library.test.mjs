@@ -225,6 +225,19 @@ describe('custom strategies', () => {
     assert.throws(() => lib.loadStrategies('[{"id":"a","rules":[{"set":{"formula":"base *"}}]}]'), /a\.rules\[0\]\.set\.formula: unexpected end/);
   });
 
+  test('a document nested without end is refused before it is read', () => {
+    const nested = (levels, inside = '') => `{"id":"s","notes":${'['.repeat(levels)}${inside}${']'.repeat(levels)},"formula":"scaled"}`;
+    for (const levels of [65, 64, 1000, 200000]) {
+      assert.throws(() => lib.loadStrategies(nested(levels)), { name: 'SyntaxError', message: /nested more than 64 levels/ });
+      assert.deepEqual(lib.strategyIds(), []);
+    }
+    for (const json of [nested(40), nested(63), nested(1, `"${'[{'.repeat(500)}"`), nested(1, String.raw`"\"${'['.repeat(500)}\\"`)]) {
+      lib.loadStrategies(json);
+      assert.deepEqual(lib.strategyIds(), ['s']);
+      lib.clearStrategies?.();
+    }
+  });
+
   test('names are found or explained', () => {
     assert.throws(() => lib.cdp(16, 'brnad'), /no strategy 'brnad'/);
     assert.throws(() => lib.cdp(16, 'base * sww'), /unknown name 'sww'/);
