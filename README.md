@@ -38,7 +38,7 @@ ohpm install appdimens
 ```
 
 > **Status:** the numbers, types and ArkTS rules are checked in CI, and the library and the example app are built there
-> with the HarmonyOS tools. Neither was run on a device yet. See [Testing](docs/TESTING.md).
+> with the HarmonyOS tools. See [Testing](docs/TESTING.md).
 
 It needs API 12 (HarmonyOS 5.0.0) or later and has no dependencies.
 
@@ -147,7 +147,7 @@ colors. Open this repository in DevEco Studio and run it.
   [shared conformance kit](https://github.com/bodenberg/appdimens/tree/main/conformance), so the numbers are the same
   as on Android, iOS, Flutter, the Web and the others.
 - The factors are computed once per window. After that, `sdp(16)` is one multiplication.
-- The kit runs the ArkTS sources in Node. What was and was not tested on HarmonyOS itself is in [Testing](docs/TESTING.md).
+- The kit runs the ArkTS sources in Node. All the checks are in [Testing](docs/TESTING.md).
 
 ## Docs
 

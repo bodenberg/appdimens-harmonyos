@@ -5,7 +5,7 @@
 - [README](README.md): install, set up in the UIAbility, names, strategies
 - [API](docs/API.md): every function, how the window is read, scopes
 - [Custom strategies](docs/CUSTOM.md): code, text formulas, JSON
-- [Testing](docs/TESTING.md): what runs in CI and what still needs a device
+- [Testing](docs/TESTING.md): what runs in CI, and a list for checking an app on a device
 - [Skill](skills/appdimens-harmonyos/SKILL.md)
 - [Hub](https://github.com/bodenberg/appdimens) · [Theory](https://github.com/bodenberg/appdimens/blob/main/DOCS/THEORY.md)
 

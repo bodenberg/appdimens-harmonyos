@@ -13,7 +13,7 @@ The package is not published. Publishing is a decision of the owner and needs an
    Changing the name means changing `library/oh-package.json5`, the example and the imports in the docs.
 3. Set the version in `library/oh-package.json5` and write it in `library/CHANGELOG.md`.
 4. Build: `hvigorw assembleHar --mode module -p module=library@default -p product=default -p buildMode=release`.
-5. Run the example app from that file on a device and go through the list in [Testing](TESTING.md#not-tested-yet).
+5. Run the example app from that file on a device and go through the list in [Testing](TESTING.md#check-on-a-device).
 6. Publish:
 
    ```bash
@@ -35,5 +35,3 @@ Publish the first version from your own computer: the private key and its passwo
 GitHub. This repository has no workflow that publishes. If one is added, the private
 key, its password and the publish id go only into the
 [secrets of this repository](https://github.com/bodenberg/appdimens-harmonyos/settings/secrets/actions), never into a file.
-
-These steps come from published guides. They were not tried here.

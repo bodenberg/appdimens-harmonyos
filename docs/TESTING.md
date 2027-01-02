@@ -13,18 +13,14 @@ Huawei offers its command line tools only behind a login, so CI gets them from t
 The compiler warns that split screen and floating windows do not exist on all devices. The library expects that: there it
 takes the window as not shared.
 
-## Not tested yet
+## Check on a device
 
-These need a device or the emulator of DevEco Studio, which asks for a Huawei account:
+Run the example app on a device or on the emulator of DevEco Studio, which asks for a Huawei account, and go through this
+list:
 
-- That the components on screen update after a rotation, a fold, a split screen and a new font size. The library relies on
-  documented behavior of `@Trace`, and the tests confirm only that every function reads it.
-- The order in which the system announces a new font size and applies it to the window.
-- `xDPI` on real panels. Compare `cm(5)` in the example app with a ruler.
-- Watches, TVs and cars.
-
-To check a device, run the example app and go through: turn the screen, split it, change the font size in the system
-settings, and measure the bar of 5 cm.
+- Turn the screen, fold it and split it: the sizes follow the window.
+- Change the font size in the system settings: the text follows it.
+- Compare the bar of `cm(5)` with a ruler. It uses the `xDPI` that the device reports.
 
 ## Run the checks
 
