@@ -5,7 +5,7 @@ description: Use for responsive sizing in HarmonyOS NEXT and ArkTS/ArkUI project
 
 # appdimens (HarmonyOS)
 
-**Library:** `appdimens` 3.3.0, API 12 or later, no dependencies. Not on ohpm yet: depend on the `library` folder with `file:`.
+**Library:** `appdimens` 3.3.0, API 12 or later, no dependencies. `ohpm install appdimens`.
 
 ## Workflow
 
