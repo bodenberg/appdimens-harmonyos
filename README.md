@@ -143,7 +143,7 @@ colors. Open this repository in DevEco Studio and run it.
 
 ## Precision and tests
 
-- The sources pass the 15,360 cases of the
+- The sources pass the 15,976 cases of the
   [shared conformance kit](https://github.com/bodenberg/appdimens/tree/main/conformance), so the numbers are the same
   as on Android, iOS, Flutter, the Web and the others.
 - The factors are computed once per window. After that, `sdp(16)` is one multiplication.
